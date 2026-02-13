@@ -1,4 +1,4 @@
-#meie ülesanne on luua lihtne vorm kasutaja andmete kontrollimiseks - nimelt kasutajanime ja parooli kontroll. 
+#meie ülesanne on luua lihtne vorm kasutaja andmete kontrollimiseks - nimelt kasutajanime ja parooli kontroll.   
 
 username = input("Sisesta kasutajanimi:")
 password = input("Sisesta parool:")

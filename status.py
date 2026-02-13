@@ -1,7 +1,7 @@
 #kirjuta programm, mis kontrollib liendi staatist tema kulutuste põhjal
 
 #kui lient on kulutanud vähemalt 5000€, siis ta staatus on platinum.
-#kui vähemalt 1000€, siis gold
+#kui vähemalt 1000€, siis gold 
 #kui vähemalt 500€, siis silver
 #kui 100€, siis bronze
 #kui alla 100€, siis tavaline klient 
