@@ -1,4 +1,4 @@
-#kirjuta programm, mis kontrollib liendi staatist tema kulutuste põhjal
+#kirjuta programm, mis kontrollib liendi staatist tema kulutuste põhjal 
 
 #kui lient on kulutanud vähemalt 5000€, siis ta staatus on platinum.
 #kui vähemalt 1000€, siis gold 
